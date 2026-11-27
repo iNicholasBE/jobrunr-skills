@@ -36,6 +36,7 @@ pro-features/           # Batches, queues, retention (JobRunr Pro)
 deployment/             # Kubernetes, horizontal scaling, storage
 frameworks/             # Per-framework integration notes
 migrations/             # Quartz → JobRunr, JDK upgrades
+  quartz-to-jobrunr/    # End-to-end Quartz → JobRunr migration skill, tested on real projects
 ai-agents/              # JobRunr as the durable task layer for agents
 ```
 

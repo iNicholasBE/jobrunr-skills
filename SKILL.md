@@ -52,7 +52,7 @@ ai-agents/          JobRunr as the durable task layer for AI agents
 | "How do I see what jobs ran last night?" | `monitoring/dashboard-setup.md` |
 | "Process 10k jobs as one logical batch" | `pro-features/batches-and-chains.md` |
 | "Deploy JobRunr workers in Kubernetes" | `deployment/kubernetes.md` |
-| "I'm coming from Quartz" | `migrations/from-quartz.md` |
+| "I'm coming from Quartz" | `migrations/from-quartz.md` (concepts), `migrations/quartz-to-jobrunr/SKILL.md` (end-to-end migration of a codebase) |
 | "My AI agent needs to schedule its own follow-up work" | `ai-agents/why-agents-need-a-scheduler.md` |
 
 ## Common multi-step flows

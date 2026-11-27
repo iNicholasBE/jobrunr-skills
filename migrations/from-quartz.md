@@ -8,6 +8,10 @@ version: 8.6.0+
 frameworks: [spring-boot, micronaut, quarkus]
 ---
 
+> To migrate a whole codebase end to end (inventory, cron conversion, tests, proof that every job fires), use the
+> [`quartz-to-jobrunr`](quartz-to-jobrunr/SKILL.md) skill in this folder. This page covers the concepts.
+
+
 # Migrating from Quartz to JobRunr
 
 Use this skill when migrating an existing application from Quartz to
